@@ -10,10 +10,10 @@ A clean, monospace Hugo theme for personal blogs with mixed Chinese and English 
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Hugo](https://img.shields.io/badge/Hugo-Extended%200.160+-FF4088?logo=hugo&logoColor=white)](https://gohugo.io/)
-[![Pages](https://github.com/chius-n/chipaper/actions/workflows/pages.yml/badge.svg)](https://github.com/chius-n/chipaper/actions)
-[![Demo](https://img.shields.io/badge/Demo-Online%20Preview-brightgreen)](https://chius-n.github.io/chipaper/)
+[![Pages](https://github.com/chius-cc/chipaper/actions/workflows/pages.yml/badge.svg)](https://github.com/chius-cc/chipaper/actions)
+[![Demo](https://img.shields.io/badge/Demo-Online%20Preview-brightgreen)](https://chius-cc.github.io/chipaper/)
 
-[Live Demo](https://chius-n.github.io/chipaper/) · [Chius's Blog](https://chius.cc/) · [Submission Notes](docs/HUGO_THEMES_SUBMISSION.md)
+[Live Demo](https://chius-cc.github.io/chipaper/) · [Chius's Blog](https://chius.cc/) · [Submission Notes](docs/HUGO_THEMES_SUBMISSION.md)
 
 </div>
 
@@ -21,7 +21,7 @@ A clean, monospace Hugo theme for personal blogs with mixed Chinese and English 
 
 The look comes from [AstroPaper](https://github.com/satnaing/astro-paper) and [Archie](https://github.com/athul/archie).
 
-![Chipaper home page](https://raw.githubusercontent.com/chius-n/chipaper/main/images/screenshot.jpg)
+![Chipaper home page](https://raw.githubusercontent.com/chius-cc/chipaper/main/images/screenshot.jpg)
 
 Body text uses **Google Sans Code** for Latin and **Sarasa Mono SC** for Chinese. The files ship with the theme and load by Unicode range. Light and dark follow the system, and a manual choice is remembered.
 
@@ -32,7 +32,7 @@ The usual pieces are here: a post list, archives, tags, search, a folding table 
 Hugo **0.158.0** or newer. The demo is built with Extended **0.161.1**.
 
 ```sh
-git clone https://github.com/chius-n/chipaper.git
+git clone https://github.com/chius-cc/chipaper.git
 cd chipaper
 hugo server --source exampleSite --baseURL http://localhost:1315/ --port 1315
 ```
@@ -42,12 +42,12 @@ hugo server --source exampleSite --baseURL http://localhost:1315/ --port 1315
 From a Hugo site that is already a Git repo:
 
 ```sh
-git submodule add https://github.com/chius-n/chipaper.git themes/chipaper
+git submodule add https://github.com/chius-cc/chipaper.git themes/chipaper
 ```
 
-Set `theme = "chipaper"`, turn on `hasCJKLanguage`, add `JSON` to the home outputs, and set `markup.highlight.noClasses = false`. The full file is [`exampleSite/hugo.toml`](https://github.com/chius-n/chipaper/blob/main/exampleSite/hugo.toml). Delete `themesDir = "../.."` in your own site. That line only lets this repository preview itself.
+Set `theme = "chipaper"`, turn on `hasCJKLanguage`, add `JSON` to the home outputs, and set `markup.highlight.noClasses = false`. The full file is [`exampleSite/hugo.toml`](https://github.com/chius-cc/chipaper/blob/main/exampleSite/hugo.toml). Delete `themesDir = "../.."` in your own site. That line only lets this repository preview itself.
 
-Posts go in `content/posts/`. Copy the archive, search, about, posts index, and tags index from [`exampleSite/content`](https://github.com/chius-n/chipaper/tree/main/exampleSite/content/). `description` in front matter is the excerpt on the home page. `showComments: false` turns comments off for one post.
+Posts go in `content/posts/`. Copy the archive, search, about, posts index, and tags index from [`exampleSite/content`](https://github.com/chius-cc/chipaper/tree/main/exampleSite/content/). `description` in front matter is the excerpt on the home page. `showComments: false` turns comments off for one post.
 
 ```toml
 [params.author]
@@ -102,15 +102,15 @@ The script runs under uv, pins the Sarasa release, and does not install fonts on
 
 ## Demo and updates
 
-The [Pages workflow](https://github.com/chius-n/chipaper/blob/main/.github/workflows/pages.yml) builds the example site on pushes and pull requests, and deploys `main` to GitHub Pages. Hugo there is pinned to 0.161.1. After a fork, set **Settings → Pages → Source** to **GitHub Actions**. The workflow reads the site URL from Pages, including a `/repository/` subpath.
+The [Pages workflow](https://github.com/chius-cc/chipaper/blob/main/.github/workflows/pages.yml) builds the example site on pushes and pull requests, and deploys `main` to GitHub Pages. Hugo there is pinned to 0.161.1. After a fork, set **Settings → Pages → Source** to **GitHub Actions**. The workflow reads the site URL from Pages, including a `/repository/` subpath.
 
 Update an installed copy with `git submodule update --remote themes/chipaper`, look at it locally, then commit the new submodule pointer in your blog.
 
 ## License
 
-Theme code is [MIT](https://github.com/chius-n/chipaper/blob/main/LICENSE). The fonts keep their SIL Open Font Licenses.
+Theme code is [MIT](https://github.com/chius-cc/chipaper/blob/main/LICENSE). The fonts keep their SIL Open Font Licenses.
 
-Templates and scripts are written for Hugo. AstroPaper and Archie are visual references. Upstream projects, the files this theme looked at, and the full license texts are in [THIRD_PARTY_NOTICES.md](https://github.com/chius-n/chipaper/blob/main/THIRD_PARTY_NOTICES.md).
+Templates and scripts are written for Hugo. AstroPaper and Archie are visual references. Upstream projects, the files this theme looked at, and the full license texts are in [THIRD_PARTY_NOTICES.md](https://github.com/chius-cc/chipaper/blob/main/THIRD_PARTY_NOTICES.md).
 
 ---
 

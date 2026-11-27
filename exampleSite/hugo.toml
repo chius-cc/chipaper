@@ -1,4 +1,4 @@
-baseURL = "https://chius-n.github.io/chipaper/"
+baseURL = "https://chius-cc.github.io/chipaper/"
 title = "Chipaper"
 theme = "chipaper"
 themesDir = "../.."
@@ -74,7 +74,7 @@ summaryLength = 80
 [[params.social]]
   name = "GitHub"
   icon = "github"
-  url = "https://github.com/chius-n/chipaper"
+  url = "https://github.com/chius-cc/chipaper"
 
 [[languages.zh.menus.main]]
   name = "文章"
@@ -94,7 +94,7 @@ summaryLength = 80
   weight = 40
 [[languages.zh.menus.main]]
   name = "GitHub"
-  url = "https://github.com/chius-n/chipaper"
+  url = "https://github.com/chius-cc/chipaper"
   weight = 50
   [languages.zh.menus.main.params]
     target = "_blank"
@@ -117,7 +117,7 @@ summaryLength = 80
   weight = 40
 [[languages.zh-tw.menus.main]]
   name = "GitHub"
-  url = "https://github.com/chius-n/chipaper"
+  url = "https://github.com/chius-cc/chipaper"
   weight = 50
   [languages.zh-tw.menus.main.params]
     target = "_blank"
@@ -140,7 +140,7 @@ summaryLength = 80
   weight = 40
 [[languages.en.menus.main]]
   name = "GitHub"
-  url = "https://github.com/chius-n/chipaper"
+  url = "https://github.com/chius-cc/chipaper"
   weight = 50
   [languages.en.menus.main.params]
     target = "_blank"

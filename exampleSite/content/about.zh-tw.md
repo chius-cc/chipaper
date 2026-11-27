@@ -9,6 +9,6 @@ Chipaper 是我為[自己的部落格](https://chius.cc/)寫的 Hugo 主題，�
 
 這裡的文章用來示範中英文混排、程式碼區塊和表格。儲存庫裡有安裝說明。
 
-[chius-n/chipaper →](https://github.com/chius-n/chipaper)
+[chius-cc/chipaper →](https://github.com/chius-cc/chipaper)
 
 程式碼採用 MIT 授權，字型保留各自的 SIL Open Font License。

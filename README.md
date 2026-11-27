@@ -10,10 +10,10 @@
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Hugo](https://img.shields.io/badge/Hugo-Extended%200.160+-FF4088?logo=hugo&logoColor=white)](https://gohugo.io/)
-[![Pages](https://github.com/chius-n/chipaper/actions/workflows/pages.yml/badge.svg)](https://github.com/chius-n/chipaper/actions)
-[![Demo](https://img.shields.io/badge/Demo-Online%20Preview-brightgreen)](https://chius-n.github.io/chipaper/)
+[![Pages](https://github.com/chius-cc/chipaper/actions/workflows/pages.yml/badge.svg)](https://github.com/chius-cc/chipaper/actions)
+[![Demo](https://img.shields.io/badge/Demo-Online%20Preview-brightgreen)](https://chius-cc.github.io/chipaper/)
 
-[在线演示](https://chius-n.github.io/chipaper/) · [我的博客](https://chius.cc/) · [主题收录笔记](docs/HUGO_THEMES_SUBMISSION.md)
+[在线演示](https://chius-cc.github.io/chipaper/) · [我的博客](https://chius.cc/) · [主题收录笔记](docs/HUGO_THEMES_SUBMISSION.md)
 
 </div>
 
@@ -21,7 +21,7 @@
 
 样子参考了 [AstroPaper](https://github.com/satnaing/astro-paper) 和 [Archie](https://github.com/athul/archie)。
 
-![Chipaper 首页](https://raw.githubusercontent.com/chius-n/chipaper/main/images/screenshot.jpg)
+![Chipaper 首页](https://raw.githubusercontent.com/chius-cc/chipaper/main/images/screenshot.jpg)
 
 正文用 **Google Sans Code** 和 **更纱等宽黑体（Sarasa Mono SC）**。字体文件放在主题里，按 Unicode 分段加载。浅色和深色跟着系统走，手动切换过会记住。
 
@@ -32,7 +32,7 @@ Hugo **0.158.0** 以上就能构建。这个仓库的 Demo 用 Extended **0.161.
 ## 本地看一眼
 
 ```sh
-git clone https://github.com/chius-n/chipaper.git
+git clone https://github.com/chius-cc/chipaper.git
 cd chipaper
 hugo server --source exampleSite --baseURL http://localhost:1315/ --port 1315
 ```
@@ -44,7 +44,7 @@ hugo server --source exampleSite --baseURL http://localhost:1315/ --port 1315
 博客已经是 Git 仓库的话，在根目录执行：
 
 ```sh
-git submodule add https://github.com/chius-n/chipaper.git themes/chipaper
+git submodule add https://github.com/chius-cc/chipaper.git themes/chipaper
 ```
 
 `hugo.toml` 可以先写成这样：
@@ -106,9 +106,9 @@ enableRobotsTXT = true
   weight = 40
 ```
 
-完整例子在 [`exampleSite/hugo.toml`](https://github.com/chius-n/chipaper/blob/main/exampleSite/hugo.toml)。里面的 `themesDir = "../.."` 只为了在本仓库里跑 Demo，自己的博客删掉这一行。
+完整例子在 [`exampleSite/hugo.toml`](https://github.com/chius-cc/chipaper/blob/main/exampleSite/hugo.toml)。里面的 `themesDir = "../.."` 只为了在本仓库里跑 Demo，自己的博客删掉这一行。
 
-这几个页面从 [`exampleSite/content/`](https://github.com/chius-n/chipaper/tree/main/exampleSite/content/) 抄一份再改：
+这几个页面从 [`exampleSite/content/`](https://github.com/chius-cc/chipaper/tree/main/exampleSite/content/) 抄一份再改：
 
 | 路径 | front matter |
 | --- | --- |
@@ -218,11 +218,11 @@ html[data-theme="dark"] { --accent: #eab38b; }
 uv run scripts/build-fonts.py
 ```
 
-脚本用 uv 跑，依赖留在临时环境里，也不会往系统里装字体。Sarasa 的版本写在脚本里。源文件下到临时目录，生成的字体和 CSS 提交在主题里。许可证在 [`licenses/`](https://github.com/chius-n/chipaper/tree/main/licenses/)。
+脚本用 uv 跑，依赖留在临时环境里，也不会往系统里装字体。Sarasa 的版本写在脚本里。源文件下到临时目录，生成的字体和 CSS 提交在主题里。许可证在 [`licenses/`](https://github.com/chius-cc/chipaper/tree/main/licenses/)。
 
 ## 这个仓库的演示站
 
-[`pages.yml`](https://github.com/chius-n/chipaper/blob/main/.github/workflows/pages.yml) 会在 `main` 上构建 `exampleSite/` 并发布到 GitHub Pages。PR 只构建。工作流里的 Hugo 固定为 0.161.1。
+[`pages.yml`](https://github.com/chius-cc/chipaper/blob/main/.github/workflows/pages.yml) 会在 `main` 上构建 `exampleSite/` 并发布到 GitHub Pages。PR 只构建。工作流里的 Hugo 固定为 0.161.1。
 
 Fork 之后，到 **Settings → Pages → Source** 选 **GitHub Actions**，再跑一遍工作流。站点地址从 Pages 读取，`/仓库名/` 这种子路径也能用。
 
@@ -238,11 +238,11 @@ git commit -m "Update Chipaper"
 
 ## 许可
 
-代码是 [MIT](https://github.com/chius-n/chipaper/blob/main/LICENSE)。字体沿用各自的 SIL Open Font License 1.1。
+代码是 [MIT](https://github.com/chius-cc/chipaper/blob/main/LICENSE)。字体沿用各自的 SIL Open Font License 1.1。
 
-模板和页面脚本是按 Hugo 写的。AstroPaper 和 Archie 是样子上的参考。参考了哪些文件、许可证全文，见 [`THIRD_PARTY_NOTICES.md`](https://github.com/chius-n/chipaper/blob/main/THIRD_PARTY_NOTICES.md)。
+模板和页面脚本是按 Hugo 写的。AstroPaper 和 Archie 是样子上的参考。参考了哪些文件、许可证全文，见 [`THIRD_PARTY_NOTICES.md`](https://github.com/chius-cc/chipaper/blob/main/THIRD_PARTY_NOTICES.md)。
 
-往 Hugo 官方目录送主题的记录在 [Hugo Themes 收录笔记](https://github.com/chius-n/chipaper/blob/main/docs/HUGO_THEMES_SUBMISSION.md)。
+往 Hugo 官方目录送主题的记录在 [Hugo Themes 收录笔记](https://github.com/chius-cc/chipaper/blob/main/docs/HUGO_THEMES_SUBMISSION.md)。
 
 ---
 
