@@ -9,6 +9,6 @@ English text and code use **Google Sans Code**, and Chinese text uses **Sarasa M
 
 The demo posts show how mixed Chinese and English text, code blocks, and tables look. Installation instructions are in the repository.
 
-[chius-me/chipaper →](https://github.com/chius-me/chipaper)
+[chius-n/chipaper →](https://github.com/chius-n/chipaper)
 
 The code is MIT licensed. The fonts retain their respective SIL Open Font Licenses.

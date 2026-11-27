@@ -12,7 +12,7 @@ tags: ["Hugo", "教程", "Chipaper"]
 在博客根目录：
 
 ```bash
-git submodule add https://github.com/chius-me/chipaper.git themes/chipaper
+git submodule add https://github.com/chius-n/chipaper.git themes/chipaper
 ```
 
 `hugo.toml` 里写上：
@@ -58,4 +58,4 @@ git submodule update --remote themes/chipaper
 
 本地看过，再把新的 submodule 指针提交进博客仓库。
 
-[配置的细节在仓库文档里 →](https://github.com/chius-me/chipaper)
+[配置的细节在仓库文档里 →](https://github.com/chius-n/chipaper)

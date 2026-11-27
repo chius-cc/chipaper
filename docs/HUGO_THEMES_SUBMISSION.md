@@ -33,7 +33,7 @@
 2. 在 `themes.txt` 里按字典序加一行：
 
    ```text
-   github.com/chius-me/chipaper
+   github.com/chius-n/chipaper
    ```
 
 3. 向官方 `main` 提 PR。
@@ -50,8 +50,8 @@ Title: `Add Chipaper`
 Add Chipaper, a one-column Hugo blog theme for writing in Chinese and English.
 The look comes from AstroPaper and Archie.
 
-Repository: https://github.com/chius-me/chipaper
-Demo: https://chius-me.github.io/chipaper/
+Repository: https://github.com/chius-n/chipaper
+Demo: https://chius-n.github.io/chipaper/
 License: MIT (bundled fonts keep their SIL Open Font Licenses)
 
 Latin is self-hosted Google Sans Code. Chinese is Sarasa Mono SC, split by

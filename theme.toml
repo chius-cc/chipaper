@@ -1,10 +1,10 @@
 name = "Chipaper"
 license = "MIT"
-licenselink = "https://github.com/chius-me/chipaper/blob/main/LICENSE"
+licenselink = "https://github.com/chius-n/chipaper/blob/main/LICENSE"
 description = "One-column monospace Hugo theme for blogs in Chinese and English."
 min_version = "0.158.0"
-homepage = "https://github.com/chius-me/chipaper"
-demosite = "https://chius-me.github.io/chipaper/"
+homepage = "https://github.com/chius-n/chipaper"
+demosite = "https://chius-n.github.io/chipaper/"
 tags = ["blog", "minimal", "responsive", "dark", "light", "search", "chinese"]
 features = ["responsive", "dark mode", "search", "table of contents", "syntax highlighting", "rss"]
 
